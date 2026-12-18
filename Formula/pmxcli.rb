@@ -1,8 +1,8 @@
 class Pmxcli < Formula
   desc "Manage Proxmox VE guests and inspect cluster resources from the terminal"
   homepage "https://github.com/anibalojeda/pmxcli"
-  url "https://github.com/anibalojeda/pmxcli/archive/refs/tags/v1.4.0.tar.gz"
-  sha256 "36ada57c475c8a27fba917214bc5923433f9cbb3d8fbadf144b4216a1cb564c5"
+  url "https://github.com/anibalojeda/pmxcli/archive/refs/tags/v1.5.0.tar.gz"
+  sha256 "006894f345cadcd923de2042c46adbda4a29b4db39a9a10e4d8fc1262576bc2f"
   license "AGPL-3.0-or-later"
 
   depends_on "python@3.15"
@@ -15,6 +15,7 @@ class Pmxcli < Formula
   end
 
   test do
+    assert_match "network-get-interfaces", shell_output("#{bin}/pmxcli vm-ip demo --preview")
     assert_match "resources", (zsh_completion/"_pmxcli").read
     assert_match "--vmid", (bash_completion/"pmxcli").read
     assert_match "vm-status", (fish_completion/"pmxcli.fish").read
