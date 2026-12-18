@@ -1,28 +1,28 @@
-# Homebrew tap for ProxmoxCLI
+# Homebrew tap for PMXCLI
 
-Install the [Proxmox VE command-line client](https://github.com/anibalojeda/proxmoxcli) with Homebrew.
+Install the [Proxmox VE command-line client](https://github.com/anibalojeda/pmxcli) with Homebrew.
 
 ```sh
-brew install anibalojeda/tap/proxmoxcli
-proxmoxcli --version
-proxmoxcli resources --preview
+brew install anibalojeda/tap/pmxcli
+pmxcli --version
+pmxcli resources --preview
 ```
 
-Homebrew installs Python and the bundled API catalog. The two checks above run offline. Follow the [configuration guide](https://github.com/anibalojeda/proxmoxcli#connect-to-proxmox) before connecting to your server. Keep credentials in your private configuration file.
+Homebrew installs Python and the bundled API catalog. The two checks above run offline. Follow the [configuration guide](https://github.com/anibalojeda/pmxcli#connect-to-proxmox) before connecting to your server. Keep credentials in your private configuration file.
 
-If you previously installed manually, use `type -a proxmoxcli` to check which copy your shell selects. Test the Homebrew copy directly with `"$(brew --prefix proxmoxcli)/bin/proxmoxcli" --version`.
+If you previously installed manually, use `type -a pmxcli` to check which copy your shell selects. Test the Homebrew copy directly with `"$(brew --prefix pmxcli)/bin/pmxcli" --version`.
 
 ## Update
 
 ```sh
 brew update
-brew upgrade proxmoxcli
+brew upgrade pmxcli
 ```
 
 ## Uninstall
 
 ```sh
-brew uninstall proxmoxcli
+brew uninstall pmxcli
 ```
 
 This leaves your user configuration in place. This is an independently maintained tap.
