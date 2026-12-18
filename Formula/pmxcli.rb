@@ -1,8 +1,8 @@
 class Pmxcli < Formula
   desc "Manage Proxmox VE guests and inspect cluster resources from the terminal"
   homepage "https://github.com/anibalojeda/pmxcli"
-  url "https://github.com/anibalojeda/pmxcli/archive/refs/tags/v1.2.0.tar.gz"
-  sha256 "7013fb2469c6e3f32747fe4a2b9be4930c5563bd6ffac0828e93fcd6a0fc2943"
+  url "https://github.com/anibalojeda/pmxcli/archive/refs/tags/v1.3.0.tar.gz"
+  sha256 "cee0fbc42883359a50d359200a40cd322d4d017999fb1a462cab95f9a8c27682"
   license "AGPL-3.0-or-later"
 
   depends_on "python@3.15"
