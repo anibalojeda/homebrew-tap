@@ -1,4 +1,4 @@
-# Homebrew tap for PMXCLI
+# Homebrew tap for pmxcli
 
 Install the [Proxmox VE command-line client](https://github.com/anibalojeda/pmxcli) with Homebrew.
 
