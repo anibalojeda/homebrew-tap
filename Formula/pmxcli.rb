@@ -1,8 +1,8 @@
 class Pmxcli < Formula
   desc "Manage Proxmox VE guests and inspect cluster resources from the terminal"
   homepage "https://github.com/anibalojeda/pmxcli"
-  url "https://github.com/anibalojeda/pmxcli/archive/refs/tags/v1.7.0.tar.gz"
-  sha256 "764b8cf2dab4f5628e1e7d94afeaf9e369fb42aaa16abe871e0f19eff5e3ff0b"
+  url "https://github.com/anibalojeda/pmxcli/archive/refs/tags/v1.8.0.tar.gz"
+  sha256 "276052ca2a56eeb787ef3453d6c4799fea4f4f3cceda4e4b11cd951ef50f29ef"
   license "AGPL-3.0-or-later"
 
   depends_on "python@3.15"
@@ -23,6 +23,7 @@ class Pmxcli < Formula
     assert_match "--vmid", (bash_completion/"pmxcli").read
     assert_match "vm-status", (fish_completion/"pmxcli.fish").read
     assert_equal "pmxcli #{version}", shell_output("#{bin}/pmxcli --version").strip
+    assert_match "pmxcli doctor", shell_output("#{bin}/pmxcli doctor --help")
     assert_match "--output", shell_output("#{bin}/pmxcli resources --help")
     assert_match "GET /cluster/resources", shell_output("#{bin}/pmxcli resources --preview")
     assert_match "PREVIEW ONLY", shell_output("#{bin}/pmxcli vm-stop --node lab --vmid 901 --preview")
